@@ -2,6 +2,12 @@
   "descriptiveName": "µOS++ CubeMX code for STM32F411RET6",
   "permalinkName": "device-stm32f411ret6-cubemx-xpack",
   "preferredName": "µOS++ CubeMX code for STM32F411RET6",
+  "cmakeFormatIgnore": [
+    "**/stm32cubemx/**"
+  ],
+  "clangFormatPatterns": [],
+  "jsoncFormatPatterns": [],
+  "xcdlExportPatterns": [],
   "githubActionsNodeVersions": [
     "24"
   ],
