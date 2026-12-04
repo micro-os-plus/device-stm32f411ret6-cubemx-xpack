@@ -1,7 +1,20 @@
 {
-  "descriptiveName": "µOS++ IIIe XXX",
-  "permalinkName": "micro-os-plus-iii-xxx",
-  "preferredName": "µOS++ IIIe XXX",
+  "descriptiveName": "µOS++ CubeMX code for STM32F411RET6",
+  "permalinkName": "device-stm32f411ret6-cubemx-xpack",
+  "preferredName": "µOS++ CubeMX code for STM32F411RET6",
+  "githubActionsNodeVersions": [
+    "24"
+  ],
+  "githubActionsOses": [
+    "ubuntu-24.04",
+    "ubuntu-24.04-arm",
+    "macos-15-intel",
+    "macos-15",
+    "windows-2025"
+  ],
+  "githubActionsXpmVersions": [
+    "0.23.2"
+  ],
   "skipCiTests": true,
   "skipMeson": true
 }
