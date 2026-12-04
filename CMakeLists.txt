@@ -123,9 +123,9 @@ set (MX_CMSIS_Include_Dirs ${MX_Include_Dirs})
 list (FILTER MX_CMSIS_Include_Dirs INCLUDE REGEX "/CMSIS/")
 
 # Collect the CubeMX-generated `sysmem.c`, `syscalls.c` and `startup_*.s` files
-# in `MX_Startup_src`.
-set (MX_Startup_src ${MX_Application_Src})
-list (FILTER MX_Startup_src INCLUDE REGEX
+# in `MX_Startup_Src`.
+set (MX_Startup_Src ${MX_Application_Src})
+list (FILTER MX_Startup_Src INCLUDE REGEX
       "/(sysmem\\.c|syscalls\\.c|startup_[^/]*\\.s)$"
 )
 
@@ -209,44 +209,44 @@ message (
 )
 
 # -----------------------------------------------------------------------------
-# Define the stm32cubemx-application object library.
+# Define the stm32cubemx-application objects library.
 
 # Note: It cannot be a static library, since it makes extensive use of `weak` symbols.
-add_library (stm32cubemx-application-object-library INTERFACE EXCLUDE_FROM_ALL)
+add_library (stm32cubemx-application-objects-library OBJECT EXCLUDE_FROM_ALL)
 
 # -----------------------------------------------------------------------------
 
 target_include_directories (
-  stm32cubemx-application-object-library PUBLIC ${MX_Include_Dirs}
+  stm32cubemx-application-objects-library PUBLIC ${MX_Include_Dirs}
 )
 
 target_sources (
-  stm32cubemx-application-object-library PRIVATE ${MX_Application_Src}
+  stm32cubemx-application-objects-library PRIVATE ${MX_Application_Src}
 )
 
 target_compile_definitions (
-  stm32cubemx-application-object-library PUBLIC ${MX_Defines_Syms}
+  stm32cubemx-application-objects-library PUBLIC ${MX_Defines_Syms}
 )
 
 target_link_libraries (
-  stm32cubemx-application-object-library
+  stm32cubemx-application-objects-library
   PRIVATE micro-os-plus::stm32cubemx-cmsis
 )
 
 if (COMMAND xpack_display_target_lists)
-  xpack_display_target_lists (stm32cubemx-application-object-library)
+  xpack_display_target_lists (stm32cubemx-application-objects-library)
 endif ()
 
 # -----------------------------------------------------------------------------
 
 # Aliases.
 add_library (
-  micro-os-plus::stm32cubemx-application-objects-libray ALIAS
-  stm32cubemx-application-object-library
+  micro-os-plus::stm32cubemx-application-objects-library ALIAS
+  stm32cubemx-application-objects-library
 )
 message (
   VERBOSE
-  "> micro-os-plus::stm32cubemx-application-objects-library -> stm32cubemx-application-object-library"
+  "> micro-os-plus::stm32cubemx-application-objects-library -> stm32cubemx-application-objects-library"
 )
 
 # -----------------------------------------------------------------------------
@@ -394,41 +394,41 @@ message (VERBOSE
 )
 
 # -----------------------------------------------------------------------------
-# Define the stm32cubemx-startup object library.
+# Define the stm32cubemx-startup objects library.
 
 # Note: It cannot be a static library, since it makes extensive use of `weak` symbols.
-add_library (stm32cubemx-startup-object-library INTERFACE EXCLUDE_FROM_ALL)
+add_library (stm32cubemx-startup-objects-library OBJECT EXCLUDE_FROM_ALL)
 
 # -----------------------------------------------------------------------------
 
 target_include_directories (
-  stm32cubemx-startup-object-library PUBLIC ${MX_Include_Dirs}
+  stm32cubemx-startup-objects-library PUBLIC ${MX_Include_Dirs}
 )
 
-target_sources (stm32cubemx-startup-object-library PRIVATE ${MX_Startup_Src})
+target_sources (stm32cubemx-startup-objects-library PRIVATE ${MX_Startup_Src})
 
 target_compile_definitions (
-  stm32cubemx-startup-object-library PUBLIC ${MX_Defines_Syms}
+  stm32cubemx-startup-objects-library PUBLIC ${MX_Defines_Syms}
 )
 
 target_link_libraries (
-  stm32cubemx-startup-object-library PRIVATE micro-os-plus::stm32cubemx-cmsis
+  stm32cubemx-startup-objects-library PRIVATE micro-os-plus::stm32cubemx-cmsis
 )
 
 if (COMMAND xpack_display_target_lists)
-  xpack_display_target_lists (stm32cubemx-startup-object-library)
+  xpack_display_target_lists (stm32cubemx-startup-objects-library)
 endif ()
 
 # -----------------------------------------------------------------------------
 
 # Aliases.
 add_library (
-  micro-os-plus::stm32cubemx-startup-objects-libray ALIAS
-  stm32cubemx-startup-object-library
+  micro-os-plus::stm32cubemx-startup-objects-library ALIAS
+  stm32cubemx-startup-objects-library
 )
 message (
   VERBOSE
-  "> micro-os-plus::stm32cubemx-startup-objects-library -> stm32cubemx-startup-object-library"
+  "> micro-os-plus::stm32cubemx-startup-objects-library -> stm32cubemx-startup-objects-library"
 )
 
 # -----------------------------------------------------------------------------
