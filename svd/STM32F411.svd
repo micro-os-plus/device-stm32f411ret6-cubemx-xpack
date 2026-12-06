@@ -24922,9 +24922,9 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
       </addressBlock>
       <registers>
         <register>
-          <name>ISER%s</name>
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
+          <name>ISER%s</name>
           <description>Interrupt Set-Enable Register</description>
           <addressOffset>0x0</addressOffset>
           <size>32</size>
@@ -24939,9 +24939,9 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
           </fields>
         </register>
         <register>
-          <name>ICER%s</name>
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
+          <name>ICER%s</name>
           <description>Interrupt Clear-Enable Register</description>
           <addressOffset>0x80</addressOffset>
           <size>32</size>
@@ -24956,9 +24956,9 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
           </fields>
         </register>
         <register>
-          <name>ISPR%s</name>
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
+          <name>ISPR%s</name>
           <description>Interrupt Set-Pending Register</description>
           <addressOffset>0x100</addressOffset>
           <size>32</size>
@@ -24973,9 +24973,9 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
           </fields>
         </register>
         <register>
-          <name>ICPR%s</name>
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
+          <name>ICPR%s</name>
           <description>Interrupt Clear-Pending Register</description>
           <addressOffset>0x180</addressOffset>
           <size>32</size>
@@ -24990,9 +24990,9 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
           </fields>
         </register>
         <register>
-          <name>IABR%s</name>
           <dim>8</dim>
           <dimIncrement>0x4</dimIncrement>
+          <name>IABR%s</name>
           <description>Interrupt Active Bit Register</description>
           <addressOffset>0x200</addressOffset>
           <size>32</size>
@@ -25007,9 +25007,9 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
           </fields>
         </register>
         <register>
-          <name>IPR%s</name>
           <dim>60</dim>
           <dimIncrement>0x4</dimIncrement>
+          <name>IPR%s</name>
           <description>Interrupt Priority Registers 0-59 (cover IRQ0..IRQ239)</description>
           <addressOffset>0x300</addressOffset>
           <size>32</size>
@@ -25668,9 +25668,9 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
           </fields>
         </register>
         <register>
-          <name>ID_PFR%s</name>
           <dim>2</dim>
           <dimIncrement>0x4</dimIncrement>
+          <name>ID_PFR%s</name>
           <description>Processor Feature Register, implementation defined</description>
           <addressOffset>0x40</addressOffset>
           <size>32</size>
@@ -25684,7 +25684,6 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
           <size>32</size>
           <access>read-only</access>
           <resetValue>0x00000000</resetValue>
-          <fields />
         </register>
         <register>
           <name>ID_AFR</name>
@@ -25693,12 +25692,11 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
           <size>32</size>
           <access>read-only</access>
           <resetValue>0x00000000</resetValue>
-          <fields />
         </register>
         <register>
-          <name>ID_MMFR%s</name>
           <dim>4</dim>
           <dimIncrement>0x4</dimIncrement>
+          <name>ID_MMFR%s</name>
           <description>Memory Model Feature Register, implementation defined</description>
           <addressOffset>0x50</addressOffset>
           <size>32</size>
@@ -25706,9 +25704,9 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
           <resetValue>0x00000000</resetValue>
         </register>
         <register>
-          <name>ID_ISAR%s</name>
           <dim>5</dim>
           <dimIncrement>0x4</dimIncrement>
+          <name>ID_ISAR%s</name>
           <description>Instruction Set Attributes Register, implementation defined</description>
           <addressOffset>0x60</addressOffset>
           <size>32</size>
@@ -26171,7 +26169,6 @@ xs:noNamespaceSchemaLocation="CMSIS-SVD_Schema_1_1.xsd">
           <size>32</size>
           <access>read-write</access>
           <resetValue>0x00000000</resetValue>
-          <fields />
         </register>
       </registers>
     </peripheral>
