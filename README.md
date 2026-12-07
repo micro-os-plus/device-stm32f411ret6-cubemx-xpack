@@ -63,7 +63,7 @@ xpm init # Add a package.json if not already present
 
 xpm install github:micro-os-plus/device-stm32f411ret6-cubemx-xpack#v0.1.0 --save-dev --copy
 
-ls -l xpacks/@micro-os-plus/device-stm32f411ret6-cubemx-xpack
+ls -l xpacks/@micro-os-plus/device-stm32f411ret6-cubemx
 ```
 
 Note: On Windows use `dir` and back-slashes.
@@ -92,7 +92,7 @@ git init # Unless already a Git project
 mkdir -p xpacks
 
 git submodule add https://github.com/micro-os-plus/device-stm32f411ret6-cubemx-xpack.git \
-  xpacks/@micro-os-plus/device-stm32f411ret6-cubemx-xpack
+  xpacks/@micro-os-plus/device-stm32f411ret6-cubemx
 ```
 
 ## Branches
