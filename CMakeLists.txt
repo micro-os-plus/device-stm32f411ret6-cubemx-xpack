@@ -123,8 +123,9 @@ set (MX_CMSIS_Include_Dirs ${MX_Include_Dirs})
 list (FILTER MX_CMSIS_Include_Dirs INCLUDE REGEX "/CMSIS/")
 
 # Collect the CubeMX-generated `sysmem.c`, `syscalls.c` and `startup_*.s` files
-# in `MX_Startup_Src`. `stm32*_it.c` is handled separately and must be
-# copied in the application.
+# in `MX_Startup_Src`. `stm32*_it.c` is excluded from all the libraries; the
+# application must define the handlers, as described in
+# `maintenance/docs/README-CUBEMX.md`.
 set (MX_Startup_Src ${MX_Application_Src})
 list (FILTER MX_Startup_Src INCLUDE REGEX
       "/(sysmem\\.c|syscalls\\.c|startup_[^/]*\\.s)$"
