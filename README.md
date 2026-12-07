@@ -142,13 +142,13 @@ For other build systems, consider the following details:
 
 To integrate the **device-stm32f411ret6-cubemx** source library
 into a CMake application,
-add project folder to the build:
+add the project folder to the build:
 
 ```cmake
 add_subdirectory("xpacks/@micro-os-plus/device-stm32f411ret6-cubemx")
 ```
 
-The result are several libraries that can be added as an application
+The result is several libraries that can be added as an application
 dependency.
 
 For granular access, the original ST code is split into multiple libraries.
@@ -161,7 +161,7 @@ target_link_libraries(your-target PRIVATE
 )
 ```
 
-##### CubeMX appplication
+##### CubeMX application
 
 ```cmake
 target_link_libraries(your-target PRIVATE

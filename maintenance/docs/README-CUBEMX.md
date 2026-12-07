@@ -25,7 +25,7 @@ customisations are required.
 Fortunately, STM32CubeMX uses `USER CODE` sections, which are not
 overwritten when regenerating code.
 
-#### `Core/Src/main.c`
+### `Core/Src/main.c`
 
 There are two customisations done to main:
 
@@ -81,12 +81,13 @@ are still in place.
 
 ## Interrupt and exception handlers
 
-STM32CubeMX generates the interrupt and exception handlers in `Core/Src/stm32f4xx_it.c`.
+STM32CubeMX generates the interrupt and exception handlers in
+`Core/Src/stm32f4xx_it.c`.
 
-These files are **not** part of the libraries defined by `CMakeLists.txt`
+This file is **not** part of the libraries defined by `CMakeLists.txt`
 (`stm32*_it.c` is excluded from `micro-os-plus::stm32cubemx-application`),
 to allow the applications to provide their own handlers. Therefore the
-application must define all the handlers generated in these files, otherwise
+application must define all the handlers generated in this file, otherwise
 they resolve to the weak definitions of the startup code (usually
 `Default_Handler`, which loops forever).
 
@@ -107,8 +108,8 @@ Among them, `SysTick_Handler()` is required by the HAL, since it calls
 
 Whenever the STM32CubeMX configuration is changed, for example by enabling a
 peripheral that uses interrupts or DMA, or by changing the time base source,
-and the code is regenerated, check the new handlers in `Core/Src/stm32f4xx_it.c`, and update
-the definitions in the application.
+and the code is regenerated, check the new handlers in
+`Core/Src/stm32f4xx_it.c`, and update the definitions in the application.
 
 ## CMake
 
