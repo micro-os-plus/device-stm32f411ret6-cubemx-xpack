@@ -6,8 +6,22 @@ Please check
 [GitHub](https://github.com/micro-os-plus/device-stm32f411ret6-cubemx-xpack/issues)
 and close existing issues and pull requests.
 
+## 2026-12-08
+
+- 320ffda package.json: remove git-pull-helper
+- e744df2 fix the documentation errors
+
 ## 2026-12-07
 
+- 4324fb0 README.md: update the status and the build info
+- 19df197 add the project rules, remove the xcdl files
+- 402d617 xcdl-export.mjs: re-generate top commons
+- bf56059 package.json: re-generate top commons
+- e6ea1c7 document the generated files
+- 1da06a4 package.json: remove the npm-packages-helper dependency
+- 4aace5e package.json: remove the prettier action
+- a742c1b re-generate top commons
+- 1bc28e3 add CHANGELOG.md
 - 0099ca6 README-MAINTAINER.md: create the clone folder
 - 3db24fb CMakeLists.txt: explain the stm32*_it.c exclusion
 - ff0ea43 say the hook is defined in the application

@@ -70,7 +70,7 @@ Check GitHub issues and pull requests:
 
 - <https://github.com/micro-os-plus/device-stm32f411ret6-cubemx-xpack/issues/>
 
-and fix them; assign them to a milestone (like `1.0.2`).
+and fix them; assign them to a milestone (like `1.0.3`).
 
 ### Update the `README*.md` files
 
@@ -87,7 +87,7 @@ related to the new version:
   `- <hash> <subject>` items, under a `## <date>` heading
 - open the `CHANGELOG.md` file, and check if all previous fixed
   issues are in; edit the items if needed
-- commit with a message like _CHANGELOG.md: update_
+- commit with a message like _prepare v1.0.3_
 
 ### Push changes
 
@@ -103,7 +103,7 @@ related to the new version:
   if other files are listed, fix the `.npmignore` template of
   `npm-packages-helper`, since the file is generated (see
   _Generated files_ above)
-- `npm version 1.0.2`
+- `npm version 1.0.3`
 - the `postversion` npm script should push to origin and update tags
 
 ### Update the stable branch
