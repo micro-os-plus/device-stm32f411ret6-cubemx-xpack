@@ -122,6 +122,12 @@ get_directory_property (
 set (MX_CMSIS_Include_Dirs ${MX_Include_Dirs})
 list (FILTER MX_CMSIS_Include_Dirs INCLUDE REGEX "/CMSIS/")
 
+# Collect the device definitions (`STM32*xx`, `CORE_*`) in
+# `MX_CMSIS_Defines_Syms`; the HAL definitions (`USE_HAL_DRIVER`, `DEBUG`) are
+# not included, so that the CMSIS library does not pull in the HAL headers.
+set (MX_CMSIS_Defines_Syms ${MX_Defines_Syms})
+list (FILTER MX_CMSIS_Defines_Syms INCLUDE REGEX "^(STM32|CORE_)")
+
 # Collect the CubeMX-generated `sysmem.c`, `syscalls.c` and `startup_*.s` files
 # in `MX_Startup_Src`. `stm32*_it.c` is excluded from all the libraries; the
 # application must define the handlers, as described in
@@ -148,13 +154,13 @@ add_library (stm32cubemx-cmsis-interface INTERFACE EXCLUDE_FROM_ALL)
 # -----------------------------------------------------------------------------
 
 target_include_directories (
-  stm32cubemx-cmsis-interface INTERFACE ${MX_Include_Dirs}
+  stm32cubemx-cmsis-interface INTERFACE ${MX_CMSIS_Include_Dirs}
 )
 
 target_sources (stm32cubemx-cmsis-interface INTERFACE)
 
 target_compile_definitions (
-  stm32cubemx-cmsis-interface INTERFACE ${MX_Defines_Syms}
+  stm32cubemx-cmsis-interface INTERFACE ${MX_CMSIS_Defines_Syms}
 )
 
 target_link_libraries (stm32cubemx-cmsis-interface INTERFACE)
