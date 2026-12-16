@@ -61,7 +61,7 @@ There is no need to add a tag here; it will be added when the release is created
 ### Increase the version
 
 Update the `package.json` file: set the version of the next release,
-with the `-pre` suffix, for example `1.0.3-pre`; the final version is
+with the `-pre` suffix, for example `1.0.4-pre`; the final version is
 set later, by `npm version` (see below).
 
 ### Fix possible open issues
@@ -70,7 +70,7 @@ Check GitHub issues and pull requests:
 
 - <https://github.com/micro-os-plus/device-stm32f411ret6-cubemx-xpack/issues/>
 
-and fix them; assign them to a milestone (like `1.0.3`).
+and fix them; assign them to a milestone (like `1.0.4`).
 
 ### Update the `README*.md` files
 
@@ -87,7 +87,7 @@ related to the new version:
   `- <hash> <subject>` items, under a `## <date>` heading
 - open the `CHANGELOG.md` file, and check if all previous fixed
   issues are in; edit the items if needed
-- commit with a message like _prepare v1.0.3_
+- commit with a message like _prepare v1.0.4_
 
 ### Push changes
 
@@ -103,7 +103,7 @@ related to the new version:
   folders; if other files are listed, fix the `.npmignore` template of
   `npm-packages-helper`, since the file is generated (see _Generated
   files_ above)
-- `npm version 1.0.3`
+- `npm version 1.0.4`
 - the `postversion` npm script should push to origin and update tags
 
 ### Update the stable branch
