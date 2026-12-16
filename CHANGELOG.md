@@ -6,8 +6,30 @@ Please check
 [GitHub](https://github.com/micro-os-plus/device-stm32f411ret6-cubemx-xpack/issues)
 and close existing issues and pull requests.
 
+## 2026-12-16
+
+- f85ee03 prepare the next release
+- b9003c0 regenerate top commons
+- f30806b cmake template: put message() on its own line
+- 122fa6e regenerate top commons
+- 89ed3bf .claude: note that reviews make no sense
+
+## 2026-12-11
+
+- ed837f5 README-MAINTAINER.md: use npm pack --dry-run
+- 0d3d088 package.json: add the formatter actions
+- 69a0829 CMakeLists.txt: keep the HAL macros out of cmsis
+
+## 2026-12-09
+
+- f394598 add the rules to not review the generated code
+- 22a8005 re-generate top commons
+
 ## 2026-12-08
 
+- 8e9f14b package.json: update the scripts and actions
+- 76efa35 1.0.3
+- f991f43 prepare v1.0.3
 - 320ffda package.json: remove git-pull-helper
 - e744df2 fix the documentation errors
 
