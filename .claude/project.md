@@ -56,10 +56,10 @@ and no `xcdl-package.jsonc`.
   configurations with the package linked (`xpm link` in this folder,
   then `xpm run link-dependencies` in the tests).
 - **Public contract**: the interface used by the applications is made of
-  the CMake target names (`micro-os-plus::stm32cubemx-cmsis`,
-  `micro-os-plus::stm32cubemx-startup`,
-  `micro-os-plus::stm32cubemx-drivers`, and
-  `micro-os-plus::stm32cubemx-application`, each also with an
+  the CMake target names (`micro-os-plus::device-stm32f411ret6-cubemx-cmsis`,
+  `micro-os-plus::device-stm32f411ret6-cubemx-startup`,
+  `micro-os-plus::device-stm32f411ret6-cubemx-drivers`, and
+  `micro-os-plus::device-stm32f411ret6-cubemx-application`, each also with an
   `-objects-library` variant, except `-cmsis`), the `cubemx_main()`
   function, and the list of the interrupt handlers that the application
   must define, since the `stm32*_it.c` files are not compiled; a change

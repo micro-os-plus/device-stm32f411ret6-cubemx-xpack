@@ -170,7 +170,7 @@ For granular access, the original ST code is split into multiple libraries.
 
 ```cmake
 target_link_libraries(your-target PRIVATE
-  micro-os-plus::stm32cubemx-cmsis
+  micro-os-plus::device-stm32f411ret6-cubemx-cmsis
 )
 ```
 
@@ -178,7 +178,7 @@ target_link_libraries(your-target PRIVATE
 
 ```cmake
 target_link_libraries(your-target PRIVATE
-  micro-os-plus::stm32cubemx-application
+  micro-os-plus::device-stm32f411ret6-cubemx-application
 )
 ```
 
@@ -186,7 +186,7 @@ or
 
 ```cmake
 target_link_libraries(your-target PRIVATE
-  micro-os-plus::stm32cubemx-application-objects-library
+  micro-os-plus::device-stm32f411ret6-cubemx-application-objects-library
 )
 ```
 
@@ -194,7 +194,7 @@ target_link_libraries(your-target PRIVATE
 
 ```cmake
 target_link_libraries(your-target PRIVATE
-  micro-os-plus::stm32cubemx-drivers
+  micro-os-plus::device-stm32f411ret6-cubemx-drivers
 )
 ```
 
@@ -202,7 +202,7 @@ or
 
 ```cmake
 target_link_libraries(your-target PRIVATE
-  micro-os-plus::stm32cubemx-drivers-objects-library
+  micro-os-plus::device-stm32f411ret6-cubemx-drivers-objects-library
 )
 ```
 
@@ -210,7 +210,7 @@ target_link_libraries(your-target PRIVATE
 
 ```cmake
 target_link_libraries(your-target PRIVATE
-  micro-os-plus::stm32cubemx-startup
+  micro-os-plus::device-stm32f411ret6-cubemx-startup
 )
 ```
 
@@ -218,7 +218,7 @@ or
 
 ```cmake
 target_link_libraries(your-target PRIVATE
-  micro-os-plus::stm32cubemx-startup-objects-library
+  micro-os-plus::device-stm32f411ret6-cubemx-startup-objects-library
 )
 ```
 
