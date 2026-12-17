@@ -6,8 +6,16 @@ Please check
 [GitHub](https://github.com/micro-os-plus/device-stm32f411ret6-cubemx-xpack/issues)
 and close existing issues and pull requests.
 
+## 2026-12-17
+
+- 104f97a regenerate top commons
+- 26c2e60 prefix the libraries with the device name
+- 83833e2 regenerate top commons
+
 ## 2026-12-16
 
+- 401d2e4 CHANGELOG: update
+- 2bd5372 regenerate top commons
 - f85ee03 prepare the next release
 - b9003c0 regenerate top commons
 - f30806b cmake template: put message() on its own line
